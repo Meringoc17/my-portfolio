@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngọc Ánh | Personal Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fffafc;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(to right, #ffb6c1, #ffc3a0);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.8em; margin-bottom: 10px; }
+    header p { font-size: 1.2em; color: #fff7f9; }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #ff6f91;
+      margin-bottom: 30px;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      width: 60px;
+      height: 3px;
+      background: #ff8fab;
+      display: block;
+      margin: 10px auto;
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-around;
+    }
+    .about img {
+      width: 250px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      border: 5px solid #ffd1dc;
+    }
+    .about-text { max-width: 600px; text-align: justify; }
+    .about-text p { margin-bottom: 15px; }
+
+    .skills { display: flex; flex-wrap: wrap; justify-content: space-around; }
+    .skill {
+      width: 45%;
+      background: #fff;
+      padding: 20px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(255,192,203,0.4);
+    }
+    .skill-bar {
+      background: #ffe6ee;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 10px;
+      margin-top: 10px;
+    }
+    .fill {
+      background: #ff6f91;
+      height: 100%;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(255,182,193,0.5);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+    .card-body { padding: 15px; }
+    .card-body h3 { margin-bottom: 10px; color: #ff6f91; }
+
+    .contact {
+      background: #ffb6c1;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .contact a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contact a:hover { text-decoration: underline; }
+    footer {
+      background: #ff8fab;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+    @media (max-width: 768px) {
+      .about { flex-direction: column; text-align: center; }
+      .skill { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ngọc Ánh</h1>
+    <p>Creative student | Passionate about design & learning</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+      <img src="assets/profile.jpg" alt="Ngọc Ánh" />
+      <div class="about-text">
+        <p>Xin chào! Mình là <b>Ngọc Ánh</b> – một người luôn tò mò, yêu thích sáng tạo và không ngừng học hỏi. Mình đặc biệt quan tâm đến nghệ thuật kể chuyện, thiết kế, và công nghệ. Mỗi ngày là một cơ hội mới để phát triển bản thân và lan tỏa năng lượng tích cực.</p>
+        <p><b>Sở thích:</b> Du lịch, chụp ảnh, nghe nhạc, thiết kế giao diện, học ngoại ngữ.</p>
+        <p><b>Điểm mạnh:</b> Cẩn thận, sáng tạo, luôn học hỏi.</p>
+        <p><b>Điểm yếu:</b> Hay cầu toàn, hơi nhạy cảm.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3>Design & Illustration</h3>
+        <div class="skill-bar"><div class="fill" style="width: 85%;"></div></div>
+      </div>
+      <div class="skill">
+        <h3>HTML & CSS</h3>
+        <div class="skill-bar"><div class="fill" style="width: 75%;"></div></div>
+      </div>
+      <div class="skill">
+        <h3>Communication</h3>
+        <div class="skill-bar"><div class="fill" style="width: 90%;"></div></div>
+      </div>
+      <div class="skill">
+        <h3>Teamwork</h3>
+        <div class="skill-bar"><div class="fill" style="width: 80%;"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <img src="assets/project1.jpg" alt="Project 1" />
+        <div class="card-body">
+          <h3>Personal Blog Design</h3>
+          <p>Một dự án blog cá nhân mình thiết kế với phong cách nhẹ nhàng, tối giản.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/project2.jpg" alt="Project 2" />
+        <div class="card-body">
+          <h3>Photography Showcase</h3>
+          <p>Bộ sưu tập ảnh ghi lại những khoảnh khắc trong hành trình khám phá của mình.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:ngocanh.contact@gmail.com">ngocanh.contact@gmail.com</a></p>
+    <p>
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">LinkedIn</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Portfolio of Ngọc Ánh | Made with ❤️ and creativity
+  </footer>
+
+</body>
+</html>
